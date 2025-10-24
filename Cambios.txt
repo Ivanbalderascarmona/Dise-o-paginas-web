@@ -1,0 +1,5 @@
+He cambiado el color de texto.
+He cambiado la imagen de intro.
+he cambiado la fuente de letra.
+He cambiado el texto de la seccion intro.
+He cambiado la imagen de la seccion work.
